@@ -1113,6 +1113,7 @@ algorithms, knowledgebase and AI technology.
 * [Insecam](https://insecam.org/) - Live cameras directory
 * [Internet Archive: Open Source Videos](https://archive.org/details/opensource_movies)
 * [Metatube](https://www.metatube.com)
+* [TimeTube](https://www.timetube.app/) - Browse a YouTube channel's public uploads on a timeline and filter them by date and keyword. Free tier, no account needed to start.
 * [Tubuep](https://github.com/bibanon/tubeup) - Downloads online videos via yt-dlp, then reuploads them to the Internet Archive for preservation. Note: if you would like to archive comments too, you need to install version 0.0.33 and use the --get-comments flag, however you will still have the new yt-dlp fixes and features, but existing tubeup bugs cannot be fixed, unless you do manual work.
 * [Veoh](https://www.veoh.com)
 * [Video Stabilization Methods](https://github.com/yaochih/awesome-video-stabilization)
